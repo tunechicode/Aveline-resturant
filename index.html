@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AVELINE | Fine Dining Experience</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+
+<body>
+  
+  <header>
+    <nav class="navbar">
+      <a href="#" class="logo">AVELINE<span>RESTAURANT</span></a>
+
+      <div class="navlinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <a href="#" class="booking-btn">Book a Table</a>
+
+      <button class="menu-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section">
+       <img src="/img/aveline.jpg" alt="Elegant Aveline restaurant interior" class="hero-bg">
+      <div class="hero-content">
+        <p class="intro">EXQUISITE CUISINE • REFINED AMBIENCE • TIMELESS ELEGANCE</p>
+        <h1>A NEW EXPRESSION OF FINE DINING.</h1>
+        <p class="description">
+          Indulge in a culinary journey where exceptional taste
+          meets sophisticated ambience.
+        </p>
+        <div class="cta-wrap">
+          <a href="#menu" class="cta-button">EXPLORE OUR MENU →</a>
+        </div>
+      </div>
+
+    </section>
+    <!-- About Section -->
+<section class="about-section" id="about">
+
+
+  <div class="about-content">
+
+    <p class="section-label">OUR STORY</p>
+
+    <h2>Where Every Detail<br>Creates an Experience.</h2>
+
+    <p>
+      At Aveline, dining is more than a meal. It is an experience
+      shaped by exceptional ingredients, thoughtful preparation,
+      and an atmosphere designed for unforgettable moments.
+    </p>
+
+    <p>
+      From the first impression to the final course, every detail
+      reflects our passion for fine dining.
+    </p>
+
+    <a href="#experience" class="text-link">
+      DISCOVER OUR STORY →
+    </a>
+
+  </div>
+
+</section>
+<!-- Signature Menu -->
+<section class="menu-section" id="menu">
+
+  <div class="menu-heading">
+    <p class="section-label">OUR SIGNATURE MENU</p>
+
+    <h2>A Culinary <span>Journey.</span></h2>
+
+    <p>
+      Discover a selection of thoughtfully prepared dishes,
+      crafted to delight every sense.
+    </p>
+  </div>
+
+  <div class="menu-container">
+
+    <!-- Dish 1 -->
+    <div class="menu-card">
+      <img src="/img/salmon.png" alt="Seared salmon">
+
+      <div class="menu-info">
+        <h3>Seared Salmon</h3>
+
+        <p>
+          Fresh salmon with herb butter, served with
+          seasonal vegetables.
+        </p>
+
+        <span>$45</span>
+      </div>
+    </div>
+
+    <!-- Dish 2 -->
+    <div class="menu-card">
+      <img src="/img/filetmignon.png" alt="Filet mignon">
+
+      <div class="menu-info">
+        <h3>Filet Mignon</h3>
+
+        <p>
+          Tender beef fillet with truffle mashed
+          potatoes.
+        </p>
+
+        <span>$60</span>
+      </div>
+    </div>
+
+    <!-- Dish 3 -->
+    <div class="menu-card">
+      <img src="/img/tuscanapasta.png" alt="Creamy Tuscan pasta">
+
+      <div class="menu-info">
+        <h3>Creamy Tuscan Pasta</h3>
+
+        <p>
+          Rich creamy pasta with mushrooms, spinach,
+          sun-dried tomatoes and Parmesan.
+        </p>
+
+        <span>$35</span>
+      </div>
+    </div>
+
+  </div>
+<div class="menu-controls">
+
+  <div class="menu-dots">
+    <button type="button" class="menu-dot active" aria-label="Show Seared Salmon"></button>
+    <button type="button" class="menu-dot" aria-label="Show Filet Mignon"></button>
+    <button type="button" class="menu-dot" aria-label="Show Creamy Tuscan Pasta"></button>
+  </div>
+
+</div>
+
+</section>
+<!-- Dining Experience -->
+<section class="experience-section" id="experience">
+
+  <div class="experience-content">
+
+    <p class="section-label">THE AVELINE EXPERIENCE</p>
+
+    <h2>An Atmosphere<br>To Remember.</h2>
+
+    <p>
+      Every visit is an invitation to slow down, indulge your
+      senses and enjoy the art of fine dining.
+    </p>
+
+    <p>
+      From intimate dinners to special celebrations,
+      experience exceptional hospitality in an atmosphere
+      created for unforgettable moments.
+    </p>
+
+    <a href="#reservations" class="text-link">
+      PLAN YOUR VISIT →
+    </a>
+
+  </div>
+
+</section>
+<!-- Reservations Section -->
+<section class="reservation-section" id="reservations">
+
+  <div class="reservation-heading">
+    <p class="section-label">RESERVE YOUR EXPERIENCE</p>
+    <h2>A Table <span>Awaits.</span></h2>
+    <p>
+      Join us for an unforgettable dining experience.
+      Reserve your table and let us take care of the rest.
+    </p>
+  </div>
+
+  <button type="button" class="reserve-toggle" id="reserveToggle"
+    aria-expanded="false" aria-controls="reservationForm">RESERVE A TABLE →</button>
+
+  <form class="reservation-form" id="reservationForm">
+    <button type="button" class="form-close" aria-label="Close reservation form">×</button>
+
+    <div class="form-group full">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Your full name" required>
+    </div>
+
+    <div class="form-group full">
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="Your email address" required>
+    </div>
+
+    <div class="form-group">
+      <label for="date">Date</label>
+      <input type="date" id="date" name="date" required>
+    </div>
+
+    <div class="form-group">
+      <label for="time">Preferred Time</label>
+      <input type="time" id="time" name="time" required>
+    </div>
+
+    <div class="form-group full">
+      <label for="guests">Number of Guests</label>
+      <select id="guests" name="guests" required>
+        <option value="">Select guests</option>
+        <option value="1">1 Guest</option>
+        <option value="2">2 Guests</option>
+        <option value="3">3 Guests</option>
+        <option value="4">4 Guests</option>
+        <option value="5">5 Guests</option>
+        <option value="6">6+ Guests</option>
+      </select>
+    </div>
+
+    <button type="submit" class="reservation-btn">REQUEST A RESERVATION →</button>
+  </form>
+
+  <p class="reservation-note" id="reservationNote" role="status"></p>
+</section>
+
+  </main>
+  <!-- Footer -->
+<footer class="footer" id="contact">
+
+  <div class="footer-content">
+
+    <div class="footer-brand">
+      <a href="#" class="logo">
+        AVELINE<span>RESTAURANT</span>
+      </a>
+
+      <p>
+        An expression of fine dining, exceptional taste
+        and timeless elegance.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Explore</h3>
+      <a href="#">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Our Menu</a>
+      <a href="#experience">Experience</a>
+    </div>
+
+    <div class="footer-links">
+      <h3>Reservations</h3>
+      <a href="#reservations">Book a Table</a>
+      <a href="#contact">Contact Us</a>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Get in Touch</h3>
+      <p>Enugu, Nigeria</p>
+      <p>hello@aveline.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 AVELINE RESTAURANT. All Rights Reserved.</p>
+    <p>Crafted with elegance.</p>
+  </div>
+
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  /* ===== HAMBURGER MENU ===== */
+  var menuToggle = document.querySelector('.menu-toggle');
+  var navLinks = document.querySelector('.navlinks');
+  if (menuToggle && navLinks) {
+    menuToggle.addEventListener('click', function () {
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        navLinks.classList.remove('open');
+      });
+    });
+  }
+
+  /* ===== STACKED CARD CAROUSEL ===== */
+  var stage = document.querySelector('.menu-container');
+  if (stage) {
+    var cards = Array.from(stage.querySelectorAll('.menu-card'));
+    var dots = Array.from(document.querySelectorAll('.menu-dot'));
+    var current = 0;
+
+    function render() {
+      cards.forEach(function (card, i) {
+        card.dataset.pos = (i - current + cards.length) % cards.length;
+      });
+      dots.forEach(function (dot, i) {
+        dot.classList.toggle('active', i === current);
+      });
+    }
+
+    function go(step) {
+      current = (current + step + cards.length) % cards.length;
+      render();
+    }
+
+    dots.forEach(function (dot, i) {
+      dot.addEventListener('click', function () {
+        current = i;
+        render();
+      });
+    });
+
+    var startX = 0, startY = 0, startCard = null, frontCard = null;
+    var tracking = false, dragging = false;
+
+    stage.addEventListener('pointerdown', function (e) {
+      tracking = true;
+      dragging = false;
+      startX = e.clientX;
+      startY = e.clientY;
+      startCard = e.target.closest('.menu-card');
+      frontCard = cards.find(function (c) { return c.dataset.pos === '0'; });
+    });
+
+    stage.addEventListener('pointermove', function (e) {
+      if (!tracking || !frontCard) return;
+      var dx = e.clientX - startX;
+      var dy = e.clientY - startY;
+      if (!dragging && Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(dy)) {
+        dragging = true;
+        frontCard.style.transition = 'none';
+      }
+      if (dragging) {
+        frontCard.style.transform = 'translateX(' + dx + 'px) rotate(' + (dx / 25) + 'deg)';
+      }
+    });
+
+    function finish(e) {
+      if (!tracking) return;
+      tracking = false;
+      var dx = e.clientX - startX;
+      var dy = e.clientY - startY;
+      if (frontCard) {
+        frontCard.style.transition = '';
+        frontCard.style.transform = '';
+      }
+      if (dragging) {
+        if (Math.abs(dx) > 60) go(dx < 0 ? 1 : -1);
+      } else if (Math.abs(dx) < 10 && Math.abs(dy) < 10 && startCard) {
+        go(startCard.dataset.pos === '2' ? -1 : 1);
+      }
+      dragging = false;
+    }
+
+    stage.addEventListener('pointerup', finish);
+    stage.addEventListener('pointercancel', finish);
+
+    stage.querySelectorAll('img').forEach(function (img) {
+      img.draggable = false;
+    });
+
+    render();
+  }
+
+  /* ===== RESERVATION FORM ===== */
+  var form = document.querySelector('.reservation-form');
+  if (form) {
+    var OPEN_LABEL = 'RESERVE A TABLE →';
+    var CLOSE_LABEL = 'CLOSE ×';
+
+    // Reserve button (created automatically if it is not in your HTML)
+    var toggle = document.querySelector('.reserve-toggle');
+    if (!toggle) {
+      toggle = document.createElement('button');
+      toggle.type = 'button';
+      toggle.className = 'reserve-toggle';
+      toggle.textContent = OPEN_LABEL;
+      form.parentNode.insertBefore(toggle, form);
+    }
+
+    // Close button inside the form (created automatically if missing)
+    var closeBtn = form.querySelector('.form-close');
+    if (!closeBtn) {
+      closeBtn = document.createElement('button');
+      closeBtn.type = 'button';
+      closeBtn.className = 'form-close';
+      closeBtn.setAttribute('aria-label', 'Close reservation form');
+      closeBtn.textContent = '×';
+      form.insertBefore(closeBtn, form.firstChild);
+    }
+
+    // Thank-you message (created automatically if missing)
+    var note = document.querySelector('.reservation-note');
+    if (!note) {
+      note = document.createElement('p');
+      note.className = 'reservation-note';
+      form.parentNode.insertBefore(note, form.nextSibling);
+    }
+
+    // No past dates
+    var dateInput = form.querySelector('input[type="date"]');
+    if (dateInput) {
+      var now = new Date();
+      now.setMinutes(now.getMinutes() - now.getTimezoneOffset());
+      dateInput.min = now.toISOString().slice(0, 10);
+    }
+
+    function openForm() {
+      form.classList.add('open');
+      toggle.textContent = CLOSE_LABEL;
+      note.classList.remove('show');
+    }
+
+    function closeForm() {
+      form.classList.remove('open');
+      toggle.textContent = OPEN_LABEL;
+    }
+
+    toggle.addEventListener('click', function () {
+      if (form.classList.contains('open')) {
+        closeForm();
+      } else {
+        openForm();
+      }
+    });
+
+    closeBtn.addEventListener('click', closeForm);
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeForm();
+    });
+
+    // Header "Book a Table" button and "Plan your visit" link also open the form
+    document.querySelectorAll('.booking-btn, a[href="#reservations"]').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        if (link.classList.contains('booking-btn')) {
+          e.preventDefault();
+          var section = document.getElementById('reservations');
+          if (section) section.scrollIntoView({ behavior: 'smooth' });
+        }
+        openForm();
+      });
+    });
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var nameInput = form.querySelector('input[type="text"]');
+      var firstName = nameInput ? nameInput.value.trim().split(' ')[0] : '';
+      note.textContent = 'Thank you' + (firstName ? ', ' + firstName : '') +
+        '. Your reservation request has been received. We will confirm by email shortly.';
+      note.classList.add('show');
+      form.reset();
+      closeForm();
+    });
+  }
+
+});
+</script>
+</body>
+</html>
